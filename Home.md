@@ -21,7 +21,7 @@ README](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md); 
 
 | Page | What it covers |
 | --- | --- |
-| [[Getting started]] | `docker compose up -d --build`, the ports, the data volume, authentication bootstrap, and a first project created end to end |
+| [[Getting started]] | `cp .env.example .env` and `docker compose up -d --build`, the ports, the data volume, the authentication default, and a first project created end to end |
 
 ## Feature guides
 
