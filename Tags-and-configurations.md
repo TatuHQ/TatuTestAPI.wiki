@@ -9,7 +9,7 @@ Two ways to slice the same tree:
 
 Both are stored as JSON, both are queried with a query parameter, and neither changes the folder
 hierarchy. Exact schemas and status codes live in the Swagger UI at `/api-docs` and
-[`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json).
+[`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json).
 
 ## Tags
 
@@ -121,7 +121,7 @@ cannot tell which one you mean, and name the parent-scoped route to use instead.
 configuration needs `viewer` in its home project and writing one needs `editor` there; there is no
 installation-wide short-circuit, so a configuration is not readable by every authenticated caller.
 Naming them by environment (`firefox.json`, `stage-chrome.json`) is still what keeps them legible.
-See [Storage layout v3](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for the decision.
+See [Storage layout v3](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for the decision.
 
 ## Linking a configuration to a run
 
@@ -222,12 +222,12 @@ curl -s -X PUT http://localhost:3100/projects/Payments.json \
 
 ---
 
-*Sources of truth: [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json) for the `tags` fields, the `?tags=`,
+*Sources of truth: [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json) for the `tags` fields, the `?tags=`,
 `?filter=` and `?configuration=` query parameters, the configuration routes and schemas named here;
-the storage concept in the [repository README](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md#storage-concept) for the
+the storage concept in the [repository README](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md#storage-concept) for the
 `projects/<project>/configurations/<configId>.json` layout;
-[`docs/architecture/adr-storage-layout-v3.md`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for why a
+[`docs/architecture/adr-storage-layout-v3.md`](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for why a
 configuration lives inside its project and is governed by it; the
-[compatibility contract](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/api-compatibility.md) for the
+[compatibility contract](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/api-compatibility.md) for the
 tags plan (#49) and the configurations activation plan (#69). Where this page and one of those
 disagree, the source wins and this page is a bug.*

@@ -6,7 +6,7 @@ change and bumps the version — so you can answer "what did this case look like
 what changed in 4?".
 
 Exact schemas and status codes live in the Swagger UI at `/api-docs` and
-[`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json).
+[`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json).
 
 ## The two managed fields
 
@@ -189,8 +189,8 @@ live document is the only thing that moved, and reading the history shows the sa
 
 ---
 
-*Sources of truth: [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json) for the `version` and `lastModified` fields,
+*Sources of truth: [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json) for the `version` and `lastModified` fields,
 the history routes and the `CaseHistoryEntry` schema named here; the
-[case versioning plan](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/test-case-versioning-plan.md) for the qualifying-field list, the
+[case versioning plan](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/test-case-versioning-plan.md) for the qualifying-field list, the
 snapshot rule and the `changedFields` semantics. Where this page and one of those disagree, the
 source wins and this page is a bug.*

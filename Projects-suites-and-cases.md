@@ -1,17 +1,17 @@
 # Projects, suites, and cases
 
-Tucano Test stores three things as containers: a **project** holds all the other entities, a
+TatuTest stores three things as containers: a **project** holds all the other entities, a
 **suite** groups related cases inside a project, and a **case** is the individual test. This page
 explains that hierarchy, how creation works when the parent lives in the route, and how membership
 is stored — because the last one surprises people who expect an array in the document.
 
 Nothing on this page replaces the contract. For a route's exact parameters, body schema and status
-codes, open the Swagger UI at `/api-docs` or read [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json).
+codes, open the Swagger UI at `/api-docs` or read [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json).
 
 ## The shape of the tree
 
 ```text
-TUCANO_DATA_DIR/
+TATU_DATA_DIR/
 └── projects/
     └── <project>/
         ├── project.json                 project details
@@ -290,12 +290,12 @@ copy is derived.
 
 ---
 
-*Sources of truth: the storage concept in the [repository README](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md#storage-concept)
+*Sources of truth: the storage concept in the [repository README](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md#storage-concept)
 for the folder layout and the three composition semantics;
-[`docs/architecture/adr-storage-layout-v3.md`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for why
+[`docs/architecture/adr-storage-layout-v3.md`](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for why
 runs, milestones and configurations live inside their project;
-[`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json) for
+[`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json) for
 every route, parameter and schema named here; the
-[compatibility contract](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/api-compatibility.md) for the real-home storage plan and the
+[compatibility contract](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/api-compatibility.md) for the real-home storage plan and the
 copy/move-include decisions. Where this page and one of those disagree, the source wins and this
 page is a bug.*

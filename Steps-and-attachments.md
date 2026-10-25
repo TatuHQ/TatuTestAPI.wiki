@@ -6,7 +6,7 @@ excerpt, a sample payload. This page covers the two halves: the `steps` array in
 document, and the attachment routes that store files beside it.
 
 For exact schemas, status codes and the multipart details of each route, use the Swagger UI at
-`/api-docs` or [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json). This page names routes and shows what lands on
+`/api-docs` or [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json). This page names routes and shows what lands on
 disk.
 
 ## The case document
@@ -276,9 +276,9 @@ Two more rules worth knowing:
 
 ---
 
-*Sources of truth: [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json) for every attachment and step route,
+*Sources of truth: [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json) for every attachment and step route,
 parameter and schema named here; the storage concept in the
-[repository README](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md#storage-concept) for the on-disk layout; the
-[compatibility contract](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/api-compatibility.md) for the per-step attachment plan (#93)
+[repository README](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md#storage-concept) for the on-disk layout; the
+[compatibility contract](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/api-compatibility.md) for the per-step attachment plan (#93)
 and the parent-scoped attachment routes (#290).
 Where this page and one of those disagree, the source wins and this page is a bug.*

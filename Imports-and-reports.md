@@ -5,7 +5,7 @@ whole result set in one call — JUnit XML from your existing CI, or a JSON arra
 two report routes turn the recorded runs into numbers.
 
 Exact schemas and status codes live in the Swagger UI at `/api-docs` and
-[`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json).
+[`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json).
 
 ## Importing JUnit XML
 
@@ -201,8 +201,8 @@ curl -s 'http://localhost:3100/reports/summary?projectId=Payments.json'
 
 ---
 
-*Sources of truth: [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json) for the import and report routes, their
+*Sources of truth: [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json) for the import and report routes, their
 parameters and the `ImportSummary`, `CoverageReport` and `SummaryReport` schemas named here; the
-[compatibility contract](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/api-compatibility.md) for the JUnit import plan (#85), the
+[compatibility contract](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/api-compatibility.md) for the JUnit import plan (#85), the
 JSON result import plan (#86), the coverage report plan (#94) and the summary report plan (#95).
 Where this page and one of those disagree, the source wins and this page is a bug.*

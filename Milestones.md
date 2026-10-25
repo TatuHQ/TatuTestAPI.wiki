@@ -5,7 +5,7 @@ It is a pointer document, not a container: it holds no cases of its own, and its
 from the results recorded in the runs it references — never from the live case documents.
 
 Exact schemas and status codes live in the Swagger UI at `/api-docs` and
-[`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json).
+[`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json).
 
 ## What a milestone is
 
@@ -26,7 +26,7 @@ A milestone has a **home project** — the project it is created in, whose `mile
 the document. Its id is unique there, so two projects may each hold a `v1.0.json`; the document
 routes under `/milestones/{id}` answer `409 conflict` when they cannot tell which one you mean, and
 name the parent-scoped route to use instead. See
-[Storage layout v3](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for the decision.
+[Storage layout v3](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for the decision.
 
 | Route | Operation id | What it does |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ curl -s -X POST http://localhost:3100/projects/Payments.json/milestones \
 Writing a milestone requires `owner` in its **home project** and in every project its references
 reach; reading it requires `viewer` in the same set. Creating one therefore needs `owner` in the
 project that will hold it, and a milestone that references nothing is governed by its home alone.
-See the [authentication section](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md#authentication) of the README for the role model.
+See the [authentication section](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md#authentication) of the README for the role model.
 
 ## Progress is derived, not stored
 
@@ -210,12 +210,12 @@ curl -s 'http://localhost:3100/reports/summary?milestoneId=release-4.2.json'
 
 ---
 
-*Sources of truth: [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json) for the milestone routes and the
+*Sources of truth: [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json) for the milestone routes and the
 `MilestoneProgress` schema named here; the storage concept in
-the [repository README](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md#storage-concept) for milestones referencing suites and runs
-and deriving progress from their results; [`docs/architecture/adr-storage-layout-v3.md`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md)
+the [repository README](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md#storage-concept) for milestones referencing suites and runs
+and deriving progress from their results; [`docs/architecture/adr-storage-layout-v3.md`](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md)
 for why milestones live inside their project, that a reference-less milestone is legal, and how a
 shared identifier resolves; the
-[compatibility contract](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/api-compatibility.md) for the milestone duplicate plan (#68) and
+[compatibility contract](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/api-compatibility.md) for the milestone duplicate plan (#68) and
 the progress population rule (#286).
 Where this page and one of those disagree, the source wins and this page is a bug.*

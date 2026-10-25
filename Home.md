@@ -1,18 +1,18 @@
-# Tucano Test — User Wiki
+# TatuTest — User Wiki
 
-The Tucano Test API is a file-based test case management service: it stores projects, suites,
+The TatuTest API is a file-based test case management service: it stores projects, suites,
 cases, runs, milestones, and configurations as folders and JSON documents on disk — no database —
-and exposes every operation through the HTTP contract in [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json).
+and exposes every operation through the HTTP contract in [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json).
 
-This wiki is written for the people who **use** Tucano Test. It is not the developer reference: for
+This wiki is written for the people who **use** TatuTest. It is not the developer reference: for
 the storage design, the module layout, and the build commands, read the [repository
-README](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md); for the engineering records, see [docs/](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs).
+README](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md); for the engineering records, see [docs/](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs).
 
 ## Who are you?
 
 | I want to… | Start here |
 | --- | --- |
-| Install Tucano Test and create my first project | [[Getting started]] |
+| Install TatuTest and create my first project | [[Getting started]] |
 | Understand how projects, suites, and cases are organised | [[Projects suites and cases]] |
 | Run my first authenticated API call | [[Api and authentication]] |
 | Run it in production, back it up, or fix a problem | [[Operations and troubleshooting]] |
@@ -55,11 +55,11 @@ and the page is a bug.
 
 | Concern | Authoritative source |
 | --- | --- |
-| The HTTP contract — every route, schema, and status code | [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json), rendered at `/api-docs` |
-| Storage layout and domain semantics | [README: Storage concept](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md#storage-concept) and the implementation in `src/` |
+| The HTTP contract — every route, schema, and status code | [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json), rendered at `/api-docs` |
+| Storage layout and domain semantics | [README: Storage concept](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md#storage-concept) and the implementation in `src/` |
 | Deployment model and rollback | [[Deployment guide]] |
-| Authentication and authorization | [docs/security/authentication-decision.md](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/security/authentication-decision.md) |
-| Compatibility with the legacy implementation | [docs/contracts/api-compatibility.md](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/api-compatibility.md) |
+| Authentication and authorization | [docs/security/authentication-decision.md](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/security/authentication-decision.md) |
+| Compatibility with the legacy implementation | [docs/contracts/api-compatibility.md](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/api-compatibility.md) |
 
 ## Keeping this wiki current
 
@@ -71,9 +71,9 @@ and link to `/api-docs` for the details.
 This index is exhaustive: a page that is not listed here does not exist for a reader, so a pull
 request that adds a page also adds it to the index. The structure, the source-of-truth rules, and
 the drift-prevention rule are the decision recorded in
-[docs/architecture/wiki-structure-and-publication.md](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/architecture/wiki-structure-and-publication.md);
+[docs/architecture/wiki-structure-and-publication.md](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/architecture/wiki-structure-and-publication.md);
 where this section and that record differ, the record is authoritative.
 
 If you find a page that contradicts `openapi.json`, the behaviour of the running service, or one of
 the engineering records above, that is a documentation defect — please
-[open an issue](https://github.com/TucanoTechnology/TucanoTestAPI/issues).
+[open an issue](https://github.com/TatuHQ/TatuTestAPI/issues).

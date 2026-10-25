@@ -8,7 +8,7 @@ Two related ideas cover almost every "I want the same tests over there" request:
 
 Neither is a database join: everything is folders, and the API is the only writer. Exact request
 schemas and status codes live in the Swagger UI at `/api-docs` and
-[`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json).
+[`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json).
 
 ## `copy` versus `move`
 
@@ -248,9 +248,9 @@ therefore leaves the run exactly as recorded. See [[Test runs and results]].
 
 ---
 
-*Sources of truth: [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json) for `CompositionRequest`, the duplicate
+*Sources of truth: [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json) for `CompositionRequest`, the duplicate
 request bodies, the response schemas and every operation id named here; the storage concept in the
-[repository README](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md#storage-concept) for the copy-by-default rule; the
-[compatibility contract](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/api-compatibility.md) for the copy/move-include semantics
+[repository README](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md#storage-concept) for the copy-by-default rule; the
+[compatibility contract](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/api-compatibility.md) for the copy/move-include semantics
 plans (#23, #67) and real-home storage (#65). Where this page and one of those disagree, the source
 wins and this page is a bug.*

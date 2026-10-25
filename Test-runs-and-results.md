@@ -6,7 +6,7 @@ copy of everything it executed, so editing a case afterwards never rewrites hist
 can appear in several runs with different results, and each run keeps what it saw.
 
 Exact schemas and status codes live in the Swagger UI at `/api-docs` and
-[`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json).
+[`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json).
 
 ## What a run is
 
@@ -34,7 +34,7 @@ document. The `projects` array is the coverage list — the projects whose suite
 executed — and it need not contain the home. A run id is unique within its home project, so two
 projects may each hold a `run-2026-09-14.json`; the document routes under `/test_runs/{id}` answer
 `409 conflict` when they cannot tell which one you mean, and name the parent-scoped route to use
-instead. See [Storage layout v3](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for the decision.
+instead. See [Storage layout v3](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md) for the decision.
 
 ## Creating a run and filling it
 
@@ -288,12 +288,12 @@ See [[Imports and reports]] for what those numbers mean.
 
 ---
 
-*Sources of truth: [`openapi.json`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/openapi.json) for every run, result and defect-link route,
+*Sources of truth: [`openapi.json`](https://github.com/TatuHQ/TatuTestAPI/blob/main/openapi.json) for every run, result and defect-link route,
 parameter and schema named here; the storage concept in the
-[repository README](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/README.md#storage-concept) for the `projects/<project>/test_runs/<id>.json`
-layout and the point-in-time rule; [`docs/architecture/adr-storage-layout-v3.md`](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md)
+[repository README](https://github.com/TatuHQ/TatuTestAPI/blob/main/README.md#storage-concept) for the `projects/<project>/test_runs/<id>.json`
+layout and the point-in-time rule; [`docs/architecture/adr-storage-layout-v3.md`](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/architecture/adr-storage-layout-v3.md)
 for why runs live inside their project and are governed by it; the
-[compatibility contract](https://github.com/TucanoTechnology/TucanoTestAPI/blob/main/docs/contracts/api-compatibility.md) for the
+[compatibility contract](https://github.com/TatuHQ/TatuTestAPI/blob/main/docs/contracts/api-compatibility.md) for the
 defect-link plans (#87, #88), the run case-version capture plan (#92) and the run-result merge and
 membership plan (#284, #285); the result replace and delete routes (#283) are recorded in the
 compatibility contract's breaking-change accounting. Where this page and one of those disagree, the
